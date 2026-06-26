@@ -1,0 +1,526 @@
+@charset "utf-8";
+
+@import url('<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">');
+
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-size: 16px;
+}
+
+body{
+	background: #FFF8EF;
+  	font-family: "Roboto", sans-serif;
+  	font-weight: 500;
+  	font-style: normal;
+  	font-variation-settings:
+   	 "wdth" 100;
+}
+
+li{
+	list-style: none;
+}
+
+a{
+	color: #333333;
+	text-decoration: none;
+}
+
+.hide{
+	display: none;
+}
+
+#wrap{
+	width: 100%;
+}
+
+header{
+	width: 100%;
+	height: 149px;
+}
+
+main{
+	width: 100%;
+	height: 2900px;
+}
+
+footer{
+	width: 100%;
+	height: 200px;
+	background: #F4E8D9;
+}
+
+header .bg1{
+	width: 100%;
+	height: 20px;	
+	background: #F4E8D9;
+}
+
+header .bg2{
+	width: 100%;
+	height: 110px;
+	position: relative;	
+	padding: 13px;
+}
+
+header .logo{
+	width: 100px;
+	height: 24px;
+	float: left;
+	padding: 12px;
+	position: absolute;
+	left: 900px;
+	top: 10px;
+}
+
+header .btn{
+	width: 300px;
+	float: right;
+	position: absolute;
+	right: 180px;
+	top: 20px;
+}	
+
+header .btn li{
+	float: left;
+	margin-left: 20px;
+	opacity: 0.7;
+}
+
+header .btn img{
+	width: 20px;
+}
+
+header .gnb{
+	float: left;
+	position: absolute;
+	left: 530px;
+	top: 79px;
+}
+
+header .gnb nav{
+	width: 100%;
+}
+
+header .gnb nav > ul > li{
+	float: left;
+}
+
+header .gnb nav > ul > li a{
+	width: 170px;
+	padding: 15px;
+	display: block;
+	text-align: center;	
+	font-size: 15px;
+	opacity: 0.7;
+
+}
+
+header .gnb nav > ul > li > a{
+	/*1*/
+	position: relative;
+	/*1*/
+	transition: color 0.3s;
+}
+
+header .gnb nav > ul > li > a.on{
+	border-bottom: 2px solid #473729;
+}
+
+header .gnb nav > ul > li.on > a::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+header .gnb nav > ul > li > a::after {    
+	width: 60%;       
+    height: 2px;       
+    content: '';
+    position: absolute;
+    bottom: 5px;       
+    left: 50%;        
+    transform: translateX(-50%) scaleX(0);
+    background-color: #473729;
+    transition: transform 0.3s ease-in-out;
+}
+
+header .gnb nav > ul > li > a:hover::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+header nav .submenu{
+	display: none;
+	position: absolute;
+	z-index: 100;
+}
+
+header nav .submenu a:hover{
+	color: #333333;
+	background: #E7DACA;
+}
+
+header .search_box{
+	width: 100%;
+	height: 220px;
+	background-color: #FFF8EF;
+	position: absolute;
+	top: 90px;
+	left: 0;
+	z-index: 10;
+	display: none;
+}
+
+header .search_box img{
+	width: 20px;
+	position: absolute;
+	left: 615px;
+	top: 97px;
+	z-index: 100;
+}
+
+header .search_box .searchForm{
+	width: 900px;
+	height: 70px;
+	position: relative;
+	left: 600px;
+	top: 80px;
+}
+
+header .search_box .text{
+	width: 700px;
+	height: 52px;
+	padding: 8px 12px 8px 50px;
+	border: 0;
+	border-bottom: 2px solid #473729;
+	vertical-align: middle;
+	font-weight: 400;
+	color: #473729;
+	position: absolute;
+	left: 0px;
+	top: 0px;
+}
+
+header .search_box .submit{
+	width: 100px;
+	height: 52px;
+	padding: 0;
+	border: 0;
+	font-size: 16px;
+    color: #ffffff;
+    background-color: #473729;
+    text-align: center;
+    font-weight: 600;
+ 	position: absolute;
+	left: 720px;
+	top: 0px;
+    cursor: pointer;
+}
+
+header .search_box .cls{
+	color: #473729;
+	font-size: 23px;
+	position: absolute;
+	right: 165px;
+	top: 0px;
+	cursor: pointer;
+}
+
+header .nav_box{
+	width: 100%;
+	height: 162px;
+	background: #ffffff;
+	position: absolute;
+	top: 149px;
+	left: 0;
+	z-index: 10;
+	display: none;
+}
+
+main h2{
+	position: absolute;
+	top: 320px;
+	left: 320px;
+	font-size: 30px;
+}
+
+main .pro1, .pro2, .pro3{
+	width: 1400px;
+	height: 700px;
+	background: #F4E8D9;
+	position: relative;
+	clear: both;
+	border-radius: 0px 50px 0px 50px;
+}
+
+main .pro1{
+	top: 250px;
+	left: 320px;
+	border-radius: 0px 50px 0px 50px;
+}
+
+main .pro2{
+	top: 350px;
+	left: 320px;
+	border-radius: 50px 0px 50px 0px;
+}
+
+main .pro3{
+	top: 500px;
+	left: 320px;
+	border-radius: 0px 50px 0px 50px;
+}
+
+main .pro1 .pic1{
+	width: 550px;
+	height: 100%;
+	float: left;
+	text-align: center;
+	background: #ffffff;
+	border-radius: 0px 0px 0px 50px;
+}
+
+main .pro1 .pic1 img{
+	width: 400px;
+	position: absolute;
+	top: 40px;
+	left: 80px;
+}
+
+main .pro1 .txt1{
+	width: 800px;
+	height: 100%;
+	float: right;
+	position: relative;
+}
+
+main .pro1 .txt1 h2{
+	font-size: 25px;
+	position: absolute;
+	top: 170px;
+	left: 0;
+}
+
+main .pro1 .txt1 strong{
+	font-size: 18px;
+	position: absolute;
+	top: 230px;
+	left: 0;
+	opacity: 0.5;
+}
+
+main .pro1 .txt1 p{
+	font-size: 16px;
+	position: relative;
+	margin: 20px 0;
+	top: 270px;
+	left: 0;
+	opacity: 0.8;
+}
+
+main .pro1 .txt1 h3{
+	font-size: 20px;
+	position: absolute;
+	top: 500px;
+	left: 0;
+}
+
+main .pro1 .txt1 p.info{
+	font-size: 16px;
+	position: absolute;
+	margin: 20px 0;
+	top: 530px;
+	left: 0;
+	opacity: 0.5;
+}
+
+main .pro2 .txt2{
+	width: 800px;
+	height: 100%;
+	padding: 50px;
+	float: left;
+	position: relative;
+}
+
+main .pro2 .txt2 h2{
+	font-size: 25px;
+	position: absolute;
+	top: 170px;
+	left: 50px;
+}
+
+main .pro2 .txt2 strong{
+	font-size: 18px;
+	position: absolute;
+	top: 230px;
+	left: 50px;
+	opacity: 0.5;
+}
+
+main .pro2 .txt2 p{
+	font-size: 16px;
+	position: relative;
+	margin: 0;
+	top: 270px;
+	left: 0;
+	opacity: 0.8;
+}
+
+main .pro2 .txt2 h3{
+	font-size: 20px;
+	position: absolute;
+	top: 450px;
+	left: 50px;
+}
+
+main .pro2 .txt2 p.info{
+	font-size: 16px;
+	position: absolute;
+	margin: 20px 0;
+	padding-right: 20px;
+	top: 480px;
+	left: 50px;
+	opacity: 0.5;
+}
+
+main .pro2 .pic2{
+	width: 550px;
+	height: 100%;
+	float: right;
+	text-align: center;
+	background: #ffffff;
+	border-radius: 0px 0px 50px 0px;
+}
+
+main .pro2 .pic2 img{
+	width: 400px;
+	position: absolute;
+	top: 40px;
+	right: 80px;
+}
+
+main .pro3 .pic3{
+	width: 550px;
+	height: 100%;
+	float: left;
+	text-align: center;
+	background: #ffffff;
+	border-radius: 0px 0px 0px 50px;
+}
+
+main .pro3 .pic3 img{
+	width: 400px;
+	position: absolute;
+	top: 40px;
+	left: 80px;
+}
+
+main .pro3 .txt3{
+	width: 800px;
+	height: 100%;
+	float: right;
+	position: relative;
+}
+
+main .pro3 .txt3 h2{
+	font-size: 25px;
+	position: absolute;
+	top: 170px;
+	left: 0;
+}
+
+main .pro3 .txt3 strong{
+	font-size: 18px;
+	position: absolute;
+	top: 230px;
+	left: 0;
+	opacity: 0.5;
+}
+
+main .pro3 .txt3 p{
+	font-size: 16px;
+	position: relative;
+	margin: 20px 0;
+	top: 270px;
+	left: 0;
+	opacity: 0.8;
+}
+
+main .pro3 .txt3 h3{
+	font-size: 20px;
+	position: absolute;
+	top: 500px;
+	left: 0;
+}
+
+main .pro3 .txt3 p.info{
+	font-size: 16px;
+	position: absolute;
+	margin: 20px 0;
+	top: 530px;
+	left: 0;
+	opacity: 0.5;
+}
+
+footer .footer_box{
+	width: 100%;
+	height: 100%;
+	position: relative;
+	left: 0px;
+	top: 0px;
+	clear: both;
+}
+
+footer h2{
+	position: absolute;
+	left: 330px;
+	top: 30px;
+}
+
+footer .seq{
+	position: absolute;
+	left: 320px;
+	top: 70px;
+}
+
+footer .seq li{
+	float: left;
+	padding: 0 10px;
+}
+
+footer .seq li a{
+	font-size: 12px;
+	font-weight: 250;
+}
+
+footer .sen1, .sen2{
+	float: left;
+	position: absolute;
+	font-size: 12px;
+	font-weight: 250;
+}
+
+footer .sen1{
+	left: 330px;
+	top: 110px;
+}
+
+footer .sen2{
+	left: 330px;
+	top: 140px;
+}
+
+footer .sns{
+	width: 200px;
+	float: right;
+	position: absolute;
+	right: 100px;
+	top: 20px;
+}
+
+footer .sns a{
+	padding: 0px 5px;
+}
+
+footer .sns img{
+	width: 20px;
+}
